@@ -1,7 +1,7 @@
 {
   "version": 3,
   "sources": ["../src/main.ts"],
-  "sourcesContent": ["/*\r\n * Created with @iobroker/create-adapter v2.5.0\r\n */\r\nimport type * as utils from '@iobroker/adapter-core';\r\nimport { AwtrixNg } from './awtrix-ng';\r\n\r\nif (require.main !== module) {\r\n    // Export the constructor in compact mode\r\n    module.exports = (options: Partial<utils.AdapterOptions> | undefined) => new AwtrixNg(options);\r\n} else {\r\n    // otherwise start the instance directly\r\n    (() => new AwtrixNg())();\r\n}\r\n"],
+  "sourcesContent": ["/*\n * Created with @iobroker/create-adapter v2.5.0\n */\nimport type * as utils from '@iobroker/adapter-core';\nimport { AwtrixNg } from './awtrix-ng';\n\nif (require.main !== module) {\n    // Export the constructor in compact mode\n    module.exports = (options: Partial<utils.AdapterOptions> | undefined) => new AwtrixNg(options);\n} else {\n    // otherwise start the instance directly\n    (() => new AwtrixNg())();\n}\n"],
   "mappings": ";AAIA,uBAAyB;AAEzB,IAAI,QAAQ,SAAS,QAAQ;AAEzB,SAAO,UAAU,CAAC,YAAuD,IAAI,0BAAS,OAAO;AACjG,OAAO;AAEH,GAAC,MAAM,IAAI,0BAAS,GAAG;AAC3B;",
   "names": []
 }
