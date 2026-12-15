@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "awtrix-ng",
-    "version": "0.7.1-bb.2",
+    "version": "0.7.1-bb.3",
     "news": {
       "0.7.0": {
         "en": "Added the message \"help\": a description of all messages and states for AI agents (e.g. pi-agent) and script authors, and common.supportedMessages.help\nUpdated recommended Awtrix NG firmware version to 1.3.0",

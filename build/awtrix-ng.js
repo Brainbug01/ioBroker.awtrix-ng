@@ -929,7 +929,12 @@ class AwtrixNg extends utils.Adapter {
     if (!existing) {
       return true;
     }
-    if (firstInThisRun && existing instanceof appClass && !deviceAppNames.includes(name)) {
+    if (firstInThisRun && existing instanceof appClass) {
+      if (deviceAppNames.includes(name)) {
+        this.log.warn(
+          `App with name ${name} is also an app of the device (builtin or script). Keeping the ${appType} app of this instance!`
+        );
+      }
       return false;
     }
     this.log.warn(`App with name ${name} already exists. Skipping ${appType} app!`);
